@@ -5,6 +5,8 @@ The line: the doomscrolling resolution, broken four minutes into the year.
 """
 import os
 
+# Revised after a local run: 12:04 a.m. is the joke's timestamp.
+
 TEXT = (
     "I swore off doomscrolling in bed, then broke it at 12:04 a.m. "
     "searching how to stop doomscrolling in bed."
